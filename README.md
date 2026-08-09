@@ -1,3 +1,5 @@
+
+
 # 🔩Payload-Simulator
 
 根据某张图片模拟出 TiDB 的负载，使得用 Key Visualizer 组件观测该负载时，可以呈现出该图片的图案
@@ -18,7 +20,7 @@
 `$ tiup playground --db.config config.toml`
 
 4. 通过 http://127.0.0.1:2379/dashboard 访问 TiDB 的 Dashboard 页面，默认用户名为 root，密码为空。
-5. 运行脚本文件 simulator.py 或 simulator_m.py ，后者是使用多线程的版本。
+5. 安装 Python 依赖 (`pip install mysql-connector-python Pillow`) 后，运行脚本文件 simulator.py 或 simulator_m.py ，后者是使用多线程的版本。
 6. 在 Dashboard 页面的流量可视化界面下等待至少 200 min，可看到结果。等待时间与图片的宽度有关，如果想缩短时间，可以把脚本文件中的变量 width 改为更小的数值。
 
 ## 😄Result
